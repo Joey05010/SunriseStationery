@@ -1,0 +1,38 @@
+/* Custom styles for the brighter, elegant feel */
+
+/* Gradients */
+.sunrise-orange-gradient {
+    background: linear-gradient(135deg, #FF7F50 0%, #FF6347 100%); /* Coral to Tomato - bright orange */
+}
+.sunrise-blue-gradient {
+    background: linear-gradient(135deg, #4682B4 0%, #6A5ACD 100%); /* Steel Blue to Slate Blue - rich blue */
+}
+
+/* Glow Effects */
+.text-blue-glow {
+    text-shadow: 0 0 10px rgba(70, 130, 180, 0.5); /* Steel Blue glow */
+}
+.text-orange-glow {
+    text-shadow: 0 0 10px rgba(255, 127, 80, 0.5); /* Coral glow */
+}
+
+/* Updated Hero Background for Creativity Theme */
+.hero-bg-bright {
+    background-image: url('https://placehold.co/1920x1080/E0FFFF/4682B4?text=Creative+Workspace+with+Office+Supplies'); /* Azure with blue text */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Carousel specific styles */
+.carousel-item {
+    display: none;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 0;
+}
+.carousel-item.active {
+    display: block;
+    opacity: 1;
+}
+.dot.active {
+    background-color: #4682B4 !important; /* sunrise-blue for active dot */
+}
